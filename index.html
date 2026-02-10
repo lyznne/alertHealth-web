@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="AlertHealth - A Digital Safety Net for post-discharge care in Kenya. AI-powered health monitoring with doctor-defined alerts.">
+    <meta name="keywords" content="healthcare, Kenya, after-care, patient monitoring, health alerts, AI health">
+    <meta name="theme-color" content="#0370BD">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="AlertHealth">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="AlertHealth - A Digital Safety Net">
+    <meta property="og:description" content="Bridging the after-care gap in Kenya with AI-powered health monitoring">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="./assets/og-image.png">
+
+    <title>AlertHealth - A Digital Safety Net for After-Care</title>
+
+    <!-- Preload Critical Assets -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="./manifest.json">
+
+    <!-- Favicons -->
+    <link rel="icon" type="icon" href="./assets/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
+
+    <!-- css  -->
+    <link rel="stylesheet" href="./css/styles.css">
+
+    <!-- js -->
+     <script src="./js/app.js"></script>
+     <script src="./js/sw.js"></script>
+
+</head>
+
+<body>
+    <!-- ==================== HEADER ==================== -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="#" class="logo">
+                    <img src="./assets/favicon.svg" alt="logo-alerthealth">
+                    AlertHealth
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#gap">The Gap</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#preview">Preview</a></li>
+                    <li><a href="#download">Download</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content glassmorphism fade-in-up">
+                <span class="hero-badge">🇰🇪 Made for Kenya</span>
+                <h1>A Digital Safety Net</h1>
+                <p class="hero-subtitle">Bridging the after-care gap with AI-powered health monitoring and
+                    doctor-defined alerts</p>
+                <div class="hero-actions">
+                    <a href="#download" class="btn btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                            <path d="M10 12L6 8h3V3h2v5h3l-4 4zm-6 5h12v2H4v-2z" />
+                        </svg>
+                        Download Latest Version
+                    </a>
+                    <a href="#features" class="btn btn-outline">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== THE GAP SECTION ==================== -->
+    <section id="gap" class="section gap-section">
+        <div class="container">
+            <div class="gap-content">
+                <div class="gap-text">
+                    <h2>The After-Care Crisis in Kenya</h2>
+                    <p>Every year, thousands of Kenyans are discharged from hospitals with conditions requiring careful
+                        monitoring. Yet 72 hours later, many face preventable complications—alone, without guidance, and
+                        unsure when to seek help.</p>
+                    <p>The gap between hospital discharge and full recovery is where lives are lost. AlertHealth bridges
+                        that gap with intelligent, compassionate technology.</p>
+                </div>
+                <div class="gap-stats">
+                    <div class="stat-card">
+                        <span class="stat-number">60%</span>
+                        <span class="stat-label">Experience post-discharge complications</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FEATURES SECTION ==================== -->
+    <section id="features" class="section">
+        <div class="container text-center">
+            <h2>How AlertHealth Protects You</h2>
+            <p>Three layers of intelligent care, designed by doctors for patients</p>
+
+            <div class="features-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>AI Red-Flag Detection</h3>
+                    <p>Machine learning algorithms analyze your daily check-ins against thousands of medical patterns,
+                        flagging anomalies before they become emergencies.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">⚕️</div>
+                    <h3>Doctor-Defined Alerts</h3>
+                    <p>Your clinician sets personalized thresholds based on your specific condition. If you cross them,
+                        we notify both you and your care team instantly.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">
+                        <img src="./assets/favicon.ico" alt="">
+                    </div>
+                    <h3>The Human Touch</h3>
+                    <p>Technology amplifies care, not replaces it. Every alert connects you with real medical
+                        professionals who understand your journey.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE LOGGING PREVIEW ==================== -->
+    <section id="preview" class="section">
+        <div class="container text-center">
+            <h2>10 Seconds. Every Day. That's All It Takes.</h2>
+            <p>Experience how simple daily logging saves lives</p>
+
+            <div class="logging-preview">
+                <form id="checkInForm">
+                    <div class="form-group">
+                        <label class="form-label">How are you feeling today?</label>
+                        <div class="emoji-selector">
+                            <button type="button" class="emoji-btn" data-mood="great">😊</button>
+                            <button type="button" class="emoji-btn" data-mood="okay">😐</button>
+                            <button type="button" class="emoji-btn" data-mood="bad">😞</button>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="symptoms">Any symptoms today?</label>
+                        <input type="text" id="symptoms" class="form-control"
+                            placeholder="e.g., Mild headache, No issues">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Complete Check-In</button>
+                </form>
+
+                <div class="timer" id="timer">⏱️ 0s</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DOWNLOAD SECTION ==================== -->
+    <section id="download" class="section download-section">
+        <div class="container text-center">
+            <h2>Get Started Today</h2>
+            <p>Available for Android and iOS. Free forever.</p>
+
+            <div class="download-cards">
+                <div class="download-card">
+                    <div class="platform-icon">
+                        <img src="./assets//android.png" alt="">
+                    </div>
+                    <h3>Android</h3>
+                    <p>Compatible with Android</p>
+                    <a href="./releases/alerthealth-latest.apk" class="btn" download>
+                        Download APK
+                    </a>
+                </div>
+
+                <div class="download-card">
+                    <div class="platform-icon">
+                        <img src="./assets/app-store.png" alt="">
+                    </div>
+                    <h3>iOS</h3>
+                    <p>Coming Soon to App Store</p>
+                    <a href="#" class="btn" style="opacity: 0.6; cursor: not-allowed;">
+                        Pre-Register
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>AlertHealth</h4>
+                    <p>A digital safety net for post-discharge care in Kenya.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <ul class="footer-links">
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#download">Download</a></li>
+                        <li><a href="#">Documentation</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 AlertHealth. Made with care in Kenya.</p>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
